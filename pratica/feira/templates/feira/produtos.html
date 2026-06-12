@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ titulo }}</title>
+</head>
+<body>
+
+    <h1>{{ titulo }}</h1>
+
+    <h2>Loja: {{ nome_loja }}</h2>
+
+    <ul>
+        {% for produto in produtos %}
+            <li>
+                {% if produto.Preco < 50 %}
+                    {{produto.Nome}}
+                {% endif %}
+            </li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>

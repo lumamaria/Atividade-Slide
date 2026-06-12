@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>{{ NomeLoja }}</h1>
+    <p>Ano de fundação: {{ AnoFundacao }}</p>
+
+    <ul>
+        {% for item in Servicos %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+
+    {% for produto in produtos %}
+        {{ produto.Nome }}
+    {% endfor %}
+
+
+
+</body>
+</html>
